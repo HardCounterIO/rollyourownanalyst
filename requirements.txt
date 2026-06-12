@@ -1,0 +1,4 @@
+feedparser>=6.0.11
+trafilatura>=1.12
+ollama>=0.4
+streamlit>=1.36

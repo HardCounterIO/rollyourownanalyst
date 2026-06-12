@@ -1,0 +1,10 @@
+services:
+  workshop:
+    build: .
+    working_dir: /intel-workshop
+    ports:
+      - "8501:8501"
+    environment:
+      - OLLAMA_HOST=http://host.docker.internal:11434
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

@@ -1,0 +1,5 @@
+# Bleeping Computer
+https://www.bleepingcomputer.com/feed
+
+# The Hacker News
+https://feeds.feedburner.com/TheHackersNews
