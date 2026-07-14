@@ -89,7 +89,7 @@ ollama pull gemma4:e4b
 
 ```bash
 # Clone and enter the project
-git clone https://github.com/HardCounterIO/rollyouranalyst.git
+git clone https://github.com/HardCounterIO/rollyourownanalyst.git
 cd roll-your-own-analyst
 
 # Create a virtual environment
